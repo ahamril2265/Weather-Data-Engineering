@@ -1,0 +1,6 @@
+apache-airflow==2.9.1
+pandas
+requests
+psycopg2-binary
+dash
+plotly
